@@ -1,11 +1,8 @@
 ---
-title: 'Miku Expo 2025 Jakarta Experience: "I Wish I Could Also Experience Miku Expo 2014 Too”'
+title: "I Wish I Could Also Experience Miku Expo 2014 Too"
 date: 2026-01-16T21:00:00+07:00
 image: /assets/2026-01-16-miku-expo-2025-experience/miku.jpg
-note: |-
-  I've been waiting for this for so long. I've finally experienced it, but was it as good as my expectation?
-
-  Personal takes as always.
+note: "Personal takes as always"
 ---
  It’s been two months since Miku Expo 2025 in Jakarta and I think it’s an perfect moment to look back to the event.
 
