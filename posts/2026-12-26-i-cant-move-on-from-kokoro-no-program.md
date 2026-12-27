@@ -42,3 +42,11 @@ watching their feelings grow moment by moment, watching them trying to resolve t
 Overall, I really love the story. Yes, it's not groundbreaking or anything like that, but it still left a mark on me.
 
 <small>And just like him, I felt like I'm forever stuck on that train platform.</small>
+
+Edit: I just reopened the last 2 chapters again and just realized that the kissing scene at the train platform before she boards the train 
+is so good. It’s just a way of her telling that Kyu is someone special to her. Remember the kissing scene when they were still in 
+elementary school (chapter 2)? Kyu told her that kissing is for someone special and at that time Kyu protested to her that their 
+relationship it's not that kind of special that worth a kiss out of the blue, which at that time it's not in a romantic way. But in chapter 
+34, when they grew up and realized each their feeling, she kissed him. She remembered everything (refer to chapter 20), so that kissing is 
+definitely a deliberate way of her telling him that "you're someone special to me". Which I think is so romantic and emotional, especially 
+since that's the last time they see each other, talk to each other, and touch each other. <small>maaannnnnn.....</small>
