@@ -43,6 +43,8 @@ Overall, I really love the story. Yes, it's not groundbreaking or anything like 
 
 <small>And just like him, I felt like I'm forever stuck on that train platform.</small>
 
+---
+
 Edit: I just reopened the last 2 chapters again and just realized that the kissing scene at the train platform before she boards the train 
 is so good. It’s just a way of her telling that Kyu is someone special to her. Remember the kissing scene when they were still in 
 elementary school (chapter 2)? Kyu told her that kissing is for someone special and at that time Kyu protested to her that their 
@@ -50,3 +52,11 @@ relationship it's not that kind of special that worth a kiss out of the blue, wh
 34, when they grew up and realized each their feeling, she kissed him. She remembered everything (refer to chapter 20), so that kissing is 
 definitely a deliberate way of her telling him that "you're someone special to me". Which I think is so romantic and emotional, especially 
 since that's the last time they see each other, talk to each other, and touch each other. <small>maaannnnnn.....</small>
+
+Edit 2: It's crazy that every time I reread this manga, I found something new to talk about. Going back to chapter 20 again (which btw is 
+one of my favorites so far with how bittersweet the story went), her last monologue went "Just kidding, it's okay. Even if you forget... 
+I'll remember it for you... always". Yeah, she went for having her heart a bit dejected after knowing that only she remembered everything, 
+then said this monologue, only then at the very last, as we knew and predicted already, your memories get wiped and left us the only one 
+who remembered _everything_ now. What a painful line to read.
+
+![chapter20monologue.png](../assets/2026-12-26-i-cant-move-on-from-kokoro-no-program/chapter20monologue.png)
