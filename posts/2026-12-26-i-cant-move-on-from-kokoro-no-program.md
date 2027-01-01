@@ -60,3 +60,9 @@ then said this monologue, only then at the very last, as we knew and predicted a
 who remembered _everything_ now. What a painful line to read.
 
 ![chapter20monologue.png](../assets/2026-12-26-i-cant-move-on-from-kokoro-no-program/chapter20monologue.png)
+
+Edit 3: Rereading it again, and just realized on chapter 22 (Doppelganger), the author intentionally changed the design of Ichiko slightly 
+to differentiate the "original" Ichiko and the "doppelganger" Ichiko. Such a nice touch not gonna lie.
+
+![doppelganger.png](../assets/2026-12-26-i-cant-move-on-from-kokoro-no-program/doppelganger.png)
+<small>Guess the different between the two</small>
